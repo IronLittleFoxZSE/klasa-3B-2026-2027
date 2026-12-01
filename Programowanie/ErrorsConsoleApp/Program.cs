@@ -1,0 +1,138 @@
+﻿void ErrorsV1()
+{
+    string strFirstNumber, strSecondNumber;
+    int firstNumber, secondNumber, result;
+
+    Console.WriteLine("Podaj pierwszą liczbę");
+    strFirstNumber = Console.ReadLine();
+
+    Console.WriteLine("Podaj drugą liczbę");
+    strSecondNumber = Console.ReadLine();
+
+    firstNumber = int.Parse(strFirstNumber);
+    secondNumber = int.Parse(strSecondNumber);
+
+    if (secondNumber != 0)
+    {
+        result = firstNumber / secondNumber;
+        Console.WriteLine("Wynik dzielenia: " + result);
+    }
+    else
+    {
+        Console.WriteLine("Nie można dzielić przez zero");
+    }
+}
+
+int? Div(int a, int b)
+{
+    int? result = null;
+
+    if (b != 0)
+        result = a / b;
+
+    return result;
+}
+
+void ErrorsV2()
+{
+    string strFirstNumber, strSecondNumber;
+    int firstNumber, secondNumber;
+    int? result;
+
+    Console.WriteLine("Podaj pierwszą liczbę");
+    strFirstNumber = Console.ReadLine();
+
+    Console.WriteLine("Podaj drugą liczbę");
+    strSecondNumber = Console.ReadLine();
+
+    firstNumber = int.Parse(strFirstNumber);
+    secondNumber = int.Parse(strSecondNumber);
+
+
+    result = Div(firstNumber, secondNumber);
+    if (result != null)
+        Console.WriteLine("Wynik dzielenia: " + result);
+    else
+        Console.WriteLine("Nie można dzielić przez zero");
+}
+
+int? Operation(int a, int b)
+{
+    int? result = null;
+
+    if (b != 0
+        && a >= 0)
+        result = a / b + (int)Math.Sqrt(a);
+
+    return result;
+}
+
+void ErrorsV3()
+{
+
+    string strFirstNumber, strSecondNumber;
+    int firstNumber, secondNumber;
+    int? result;
+
+    Console.WriteLine("Podaj pierwszą liczbę");
+    strFirstNumber = Console.ReadLine();
+
+    Console.WriteLine("Podaj drugą liczbę");
+    strSecondNumber = Console.ReadLine();
+
+    firstNumber = int.Parse(strFirstNumber);
+    secondNumber = int.Parse(strSecondNumber);
+
+
+    result = Operation(firstNumber, secondNumber);
+    if (result != null)
+        Console.WriteLine("Wynik dzielenia: " + result);
+    else
+        Console.WriteLine("Nie można dzielić przez zero lub pierwiastek ujemny");
+}
+
+int Operation4(int a, int b, out int result)
+{
+    result = 0;
+
+    if (b == 0 && a < 0)
+        return 1;
+    if (b == 0)
+        return 2;
+    if (a < 0)
+        return 3;
+
+    result = a / b + (int)Math.Sqrt(a);
+    return 0;
+}
+
+void ErrorsV4()
+{
+
+    string strFirstNumber, strSecondNumber;
+    int firstNumber, secondNumber;
+    int result;
+
+    Console.WriteLine("Podaj pierwszą liczbę");
+    strFirstNumber = Console.ReadLine();
+
+    Console.WriteLine("Podaj drugą liczbę");
+    strSecondNumber = Console.ReadLine();
+
+    firstNumber = int.Parse(strFirstNumber);
+    secondNumber = int.Parse(strSecondNumber);
+
+
+    int errorResult = Operation4(firstNumber, secondNumber, out result);
+    if (errorResult == 0)
+        Console.WriteLine("Wynik dzielenia: " + result);
+    else if (errorResult == 2)
+        Console.WriteLine("Nie można dzielić przez zero");
+    else if (errorResult == 3)
+    {
+        //zapisać do pliku
+    }
+}
+
+
+ErrorsV4();

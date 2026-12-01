@@ -23,6 +23,9 @@
   <Folder Name="/C#/06. Polymorphism/">
     <Project Path="PolymorphismConsoleApp/PolymorphismConsoleApp.csproj" Id="8b39ea15-6a18-4f6e-a0fa-c4195dd5e56f" />
   </Folder>
+  <Folder Name="/C#/07. Errors/">
+    <Project Path="ErrorsConsoleApp/ErrorsConsoleApp.csproj" Id="f43e660f-7d35-4be4-ae8a-4dfb1683a51c" />
+  </Folder>
   <Folder Name="/C++/" />
   <Folder Name="/C++/Strukturalne/" />
   <Folder Name="/C++/Strukturalne/01. Basics/">
