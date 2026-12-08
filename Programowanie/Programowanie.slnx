@@ -26,6 +26,9 @@
   <Folder Name="/C#/07. Errors/">
     <Project Path="ErrorsConsoleApp/ErrorsConsoleApp.csproj" Id="f43e660f-7d35-4be4-ae8a-4dfb1683a51c" />
   </Folder>
+  <Folder Name="/C#/08. Zadania 2/">
+    <Project Path="ExamTaskConsoleApp/ExamTaskConsoleApp.csproj" Id="fbcb9194-279a-4cbe-b378-0e500e7febb9" />
+  </Folder>
   <Folder Name="/C++/" />
   <Folder Name="/C++/Strukturalne/" />
   <Folder Name="/C++/Strukturalne/01. Basics/">
